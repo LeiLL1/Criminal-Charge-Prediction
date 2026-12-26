@@ -27,7 +27,7 @@ Use the validation split for checkpoint selection and reserve the test split for
 Install the Python dependencies in a virtual environment. The two TW-LegalBench scripts require a CUDA-enabled PyTorch installation and a GPU.
 
 ```bash
-python -m pip install torch transformers numpy loguru tensorboard
+python -m pip install -r code/requirements.txt
 ```
 
 Prepare a local pretrained BERT model and its tokenizer. The examples use `./models/chinese-bert-wwm-ext` as the model directory. Run the commands in Bash from the repository root.
